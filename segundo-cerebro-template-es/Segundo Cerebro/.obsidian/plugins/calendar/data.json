@@ -1,0 +1,10 @@
+{
+  "shouldConfirmBeforeCreate": true,
+  "weekStart": "locale",
+  "wordsPerDot": 250,
+  "showWeeklyNote": true,
+  "weeklyNoteFormat": "",
+  "weeklyNoteTemplate": "_Plantillas/Nota Semanal",
+  "weeklyNoteFolder": "2 ROLES/Sobre mi vida/Fases de Vida/1 Fase inicial",
+  "localeOverride": "system-default"
+}
